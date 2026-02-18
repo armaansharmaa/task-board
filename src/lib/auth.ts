@@ -2,7 +2,7 @@ import { SignJWT, jwtVerify } from "jose";
 import { cookies } from "next/headers";
 
 const JWT_SECRET = new TextEncoder().encode(
-    process.env.JWT_SECRET || "super-secret-jwt-key-change-in-production"
+    process.env.JWT_SECRET || "6MZkH8rE4nQXxY2dB5oLJpF9sCwA7VtU"
 );
 
 const COOKIE_NAME = "token";
